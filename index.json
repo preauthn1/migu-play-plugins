@@ -14,7 +14,8 @@
       "homepage": "https://github.com/preauthn1/migu-play-plugins",
       "permissions": [],
       "assets": [],
-      "script": "plugins/auto-fish/main.js"
+      "script": "plugins/auto-fish/main.js",
+      "scriptSha256": "1fdefb887ddd71ccafca99e7e726bc38e50235518d77f9334003cbf54fe73b67"
     },
     {
       "id": "auto-pickup",
@@ -29,7 +30,8 @@
       "homepage": "https://github.com/preauthn1/migu-play-plugins",
       "permissions": [],
       "assets": [],
-      "script": "plugins/auto-pickup/main.js"
+      "script": "plugins/auto-pickup/main.js",
+      "scriptSha256": "1c13c091ee3e8935690193230a105cba0d0dda4d317a9c0c4b57af71c837a00c"
     },
     {
       "id": "auto-skip",
@@ -44,7 +46,8 @@
       "homepage": "https://github.com/preauthn1/migu-play-plugins",
       "permissions": [],
       "assets": [],
-      "script": "plugins/auto-skip/main.js"
+      "script": "plugins/auto-skip/main.js",
+      "scriptSha256": "03993aba3fe3ef06f2b5073d3b82615372534f1cf465ad888d80c1cb0719a91b"
     },
     {
       "id": "eye-care",
@@ -59,7 +62,8 @@
       "homepage": "https://github.com/preauthn1/migu-play-plugins",
       "permissions": [],
       "assets": [],
-      "script": "plugins/eye-care/main.js"
+      "script": "plugins/eye-care/main.js",
+      "scriptSha256": "7f40408621e95f5da92cb48c1edafacfda96797767f884b1876a710d790d06dc"
     },
     {
       "id": "fps-overlay",
@@ -74,7 +78,8 @@
       "homepage": "https://github.com/preauthn1/migu-play-plugins",
       "permissions": [],
       "assets": [],
-      "script": "plugins/fps-overlay/main.js"
+      "script": "plugins/fps-overlay/main.js",
+      "scriptSha256": "ff23103246bf3d2a7006a5a842fd35270118a67023c65187d23edb3a88bd2ff9"
     },
     {
       "id": "genshin-map-overlay",
@@ -130,7 +135,8 @@
           "size": 69047
         }
       ],
-      "script": "plugins/genshin-map-overlay/main.js"
+      "script": "plugins/genshin-map-overlay/main.js",
+      "scriptSha256": "cfe05a644045839b48f7321643e1dc40caf30f4ca2d00b1f01600892ffb4477c"
     },
     {
       "id": "macro-recorder",
@@ -145,7 +151,8 @@
       "homepage": "https://github.com/preauthn1/migu-play-plugins",
       "permissions": [],
       "assets": [],
-      "script": "plugins/macro-recorder/main.js"
+      "script": "plugins/macro-recorder/main.js",
+      "scriptSha256": "8ce70f3cac2b059a7b1ea288ad0c7413d480f3ea6a4259a3f3022b4debab5068"
     },
     {
       "id": "spin-helper",
@@ -160,7 +167,8 @@
       "homepage": "https://github.com/preauthn1/migu-play-plugins",
       "permissions": [],
       "assets": [],
-      "script": "plugins/spin-helper/main.js"
+      "script": "plugins/spin-helper/main.js",
+      "scriptSha256": "5273704079a0b1ecface1271e6c0a02d20da0103e93c5d0a02340af40b9fb4de"
     }
   ]
 }

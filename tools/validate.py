@@ -166,6 +166,7 @@ def check_plugin(d: Path, errors: list) -> dict | None:
     icon_count = validate_icon_manifest(d, hosts, errors)
     if icon_count:
         meta['icons'] = icon_count
+    meta['scriptSha256'] = hashlib.sha256(raw).hexdigest()
     return meta
 
 
@@ -354,6 +355,7 @@ def main():
                 'permissions': sorted(meta.get('permissions', []) or []),
                 'assets': meta.get('assets', []),
                 'script': f'plugins/{meta["id"]}/main.js',
+                'scriptSha256': meta.get('scriptSha256', ''),
             })
     if errors:
         fail(errors)
